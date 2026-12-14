@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل لعبة الحمام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#E7EFF4;--ink:#13222D;--dove:#5B7487;--teal:#0E7C86;--sun:#F2B84B;--card:#fff;--line:#CFDCE5}
+*{box-sizing:border-box;margin:0}
+body{font-family:Tajawal,Tahoma,Arial,sans-serif;background:var(--sky);color:var(--ink);line-height:1.7}
+.wrap{max-width:880px;margin:auto;padding:0 20px}
+header{padding:56px 0 40px;position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+h1{font-size:clamp(2.6rem,9vw,4.6rem);font-weight:900;line-height:1.05;letter-spacing:-.5px}
+.lead{margin:14px 0 26px;color:var(--dove);font-size:1.1rem;max-width:34ch}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font:800 1.15rem Tajawal,sans-serif;padding:16px 30px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 6px 0 var(--teal);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--teal)}
+.btn:active{transform:translateY(6px);box-shadow:0 0 0 var(--teal)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--dove);font-size:.95rem}
+.meta b{color:var(--ink)}
+#status{margin-top:14px;min-height:1.6em;font-weight:500;color:var(--teal)}
+.bird{width:100%;max-width:300px;justify-self:center;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+section{padding:30px 0}
+h2{font-size:1.6rem;font-weight:800;margin-bottom:16px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.feat h3{font-size:1.05rem;margin-bottom:4px}
+.feat p{color:var(--dove);font-size:.95rem}
+ol{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 40px 20px 20px}
+ol li{margin:8px 0}
+.hash{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.hash code{direction:ltr;unicode-bidi:plaintext;font-size:.78rem;word-break:break-all;flex:1;min-width:220px;color:var(--dove)}
+.hash button{background:var(--sun);border:0;border-radius:10px;padding:8px 16px;font:800 .95rem Tajawal,sans-serif;cursor:pointer}
+footer{margin-top:30px;background:var(--ink);color:#DCE6ED;padding:32px 0;text-align:center}
+footer strong{color:var(--sun);font-size:1.2rem}
+footer small{display:block;margin-top:8px;opacity:.7}
+@media(max-width:640px){header .wrap{grid-template-columns:1fr}.bird{order:-1;max-width:190px}}
+@media(prefers-reduced-motion:reduce){.bird{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div>
+   <h1>لعبة الحمام</h1>
+   <p class="lead">حمّل اللعبة مباشرة بملف واحد، بدون تسجيل وبدون خطوات معقدة.</p>
+   <a class="btn" id="dl" href="hamam.apk" download="hamam.apk">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+    تحميل اللعبة
+   </a>
+   <div class="meta"><span>الحجم: <b>8.3 MB</b></span><span>النظام: <b>أندرويد</b></span><span>الصيغة: <b>APK</b></span></div>
+   <p id="status" role="status" aria-live="polite"></p>
+  </div>
+  <svg class="bird" viewBox="0 0 200 160" aria-hidden="true">
+   <ellipse cx="100" cy="148" rx="52" ry="6" fill="#13222D" opacity=".12"/>
+   <path d="M30 70c20-34 62-40 92-22 14 8 30 4 44-6-2 18-12 32-28 36 6 22-8 46-44 56-38 6-68-14-64-64z" fill="#5B7487"/>
+   <path d="M52 78c14-18 40-22 62-10-4 20-24 34-48 34-8 0-14-8-14-24z" fill="#8EA6B7"/>
+   <path d="M120 50c10-30 44-34 56-12-14 4-22 12-24 22z" fill="#13222D"/>
+   <circle cx="156" cy="40" r="4" fill="#F2B84B"/>
+   <path d="M176 36l18 6-18 6z" fill="#F2B84B"/>
+   <path d="M96 128v14m18-14v14" stroke="#F2B84B" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+ </div>
+</header>
+
+<main class="wrap">
+ <section>
+  <h2>لماذا هذا الموقع؟</h2>
+  <div class="feat">
+   <div><h3>رابط مباشر</h3><p>التحميل يبدأ بضغطة واحدة من الملف نفسه، بدون وسطاء وبدون إعلانات.</p></div>
+   <div><h3>خفيفة</h3><p>حجمها صغير وتنزّل بسرعة حتى على الإنترنت الضعيف.</p></div>
+   <div><h3>تحقق من الملف</h3><p>بصمة SHA-256 تتأكد بها أن الملف سليم ولم يتغير.</p></div>
+   <div><h3>تعمل على الجوال</h3><p>الصفحة مصممة للهاتف أولًا وتعمل على كل المتصفحات.</p></div>
+  </div>
+ </section>
+
+ <section>
+  <h2>طريقة التثبيت</h2>
+  <ol>
+   <li>اضغط زر «تحميل اللعبة» وانتظر انتهاء التنزيل.</li>
+   <li>افتح الملف من إشعارات التنزيل أو من مجلد «التنزيلات».</li>
+   <li>إذا ظهرت رسالة منع، اضغط «الإعدادات» وفعّل «السماح من هذا المصدر».</li>
+   <li>ارجع واضغط «تثبيت»، ثم افتح اللعبة.</li>
+  </ol>
+ </section>
+
+ <section>
+  <h2>بصمة الملف (SHA-256)</h2>
+  <div class="hash">
+   <code id="h">fbfe46808582810e617f868255e19ef00d2eb4a403e4eb8a90fec5d4ecf44718</code>
+   <button id="cp" type="button">نسخ</button>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>تطوير: <strong>أوسكار</strong> و<strong>مصطفى</strong></p>
+  <small>© <span id="y">2026</span> جميع الحقوق محفوظة للمطورين أوسكار ومصطفى</small>
+ </div>
+</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var st=document.getElementById('status');
+document.getElementById('dl').addEventListener('click',function(){
+  st.textContent='بدأ التحميل… إذا لم يبدأ، اضغط الزر مرة ثانية أو افتح الرابط في المتصفح مباشرة.';
+});
+document.getElementById('cp').addEventListener('click',function(){
+  var t=document.getElementById('h').textContent,b=this;
+  function ok(){b.textContent='تم النسخ';setTimeout(function(){b.textContent='نسخ'},1800)}
+  try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}
+  function fb(){var r=document.createRange();r.selectNode(document.getElementById('h'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}
+});
+</script>
+</body>
+</html>
